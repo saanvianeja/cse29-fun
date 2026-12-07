@@ -14,7 +14,7 @@ Hello. My name is **Saanvi**. This is *something*.
 
 > There is nothing here.
 
-Here is a word in backticks: `banana`
+Here is a word: `banana`
 
 ```
 hi
