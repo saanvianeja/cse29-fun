@@ -13,9 +13,7 @@ Hello.
 [Go back to something](./)
 
 <details>
-<summary>Do not open</summary>
-
-<p>Congratulations. You have unlocked <strong>more nothing</strong>.</p>
-<p>Reward: 🥔</p>
-
+  <summary>Do not open</summary>
+  <p>Congratulations. You have unlocked <strong>more nothing</strong>.</p>
+  <p>Your reward is a potato. 🥔</p>
 </details>
