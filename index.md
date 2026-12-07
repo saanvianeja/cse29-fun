@@ -24,6 +24,6 @@ bye
 
 ---
 
-[Random link](https://example.com)
+[Click here to see absolutely nothing](./file2.html)
 
 ![Random cat](https://placecats.com/300/200)
